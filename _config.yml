@@ -8,11 +8,11 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "air" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : Andrea Caprotti
 title_separator          : "-"
 name                     : Andrea Caprotti
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Andrea Caprotti's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://AndreaCaprotti.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -23,7 +23,7 @@ repository               : "AndreaCaprotti/AndreaCaprotti.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "CapAnd22.jpg"
   name             : Andrea Caprotti
   pronouns         : he/him  
   bio              : Quantum Mechanic 
@@ -32,7 +32,6 @@ author:
   email            : andrea.caprotti@yahoo.it
 
   # Academic websites
-  academia         : https://dakic.univie.ac.at
   arxiv            : https://arxiv.org/search/quant-ph?searchtype=author&query=Caprotti,+A
   googlescholar    : https://scholar.google.com/citations?user=5Gjz9CkAAAAJ&hl=en
   orcid            : https://orcid.org/0000-0002-4404-2216
